@@ -1,3 +1,11 @@
+# Index
+* [As a package](https://github.com/duongntbk/steganosaurus/wiki/Usage#as-a-package)
+  * [Create encrpytor](https://github.com/duongntbk/steganosaurus/wiki/Usage#create-a-encryptor-object-to-encrypt-your-plain-text-data)
+  * [Create modifier](https://github.com/duongntbk/steganosaurus/wiki/Usage#create-a-modifier-object-to-hide--retrieve-data-from-the-image-file)
+  * [Hide data](https://github.com/duongntbk/steganosaurus/wiki/Usage#hide-secret-data-into-image)
+  * [Retrieve data](https://github.com/duongntbk/steganosaurus/wiki/Usage#retrieve-secret-data-from-image)
+* [Run from command-line](https://github.com/duongntbk/steganosaurus/wiki/Usage#run-script-directly-from-command-line)
+
 # As a package
 
 ## Create a encryptor object to encrypt your plain text data
