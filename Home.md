@@ -1,6 +1,6 @@
 About steganography
 
-[https://github.com/duongntbk/steganosaurus/wiki/AboutSteganography](https://github.com/duongntbk/steganosaurus/wiki/AboutSteganography)
+[https://github.com/duongntbk/Steganography/wiki/What-is-Steganography](https://github.com/duongntbk/Steganography/wiki/What-is-Steganography)
 
 Usage
 
